@@ -1,0 +1,55 @@
+{
+  "id": "eldritch-summoner",
+  "title": "Eldritch Summoner (Wizard Subclass)",
+  "authors": [
+    {
+      "name": "Jeff Krebs"
+    }
+  ],
+  "esmodules": [
+    "scripts/eldritch-summoner.mjs"
+  ],
+  "packs": [
+    {
+      "name": "eldritch-summoner",
+      "label": "Eldritch Summoner",
+      "path": "packs/eldritch-summoner",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Homebrew",
+      "sorting": "a",
+      "color": "#3b1f4a",
+      "packs": [
+        "eldritch-summoner"
+      ],
+      "folders": []
+    }
+  ],
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "description": "Homebrew Eldritch Summoner wizard subclass (2014 rules) for Foundry VTT v14 and dnd5e 6.x. Eldritch Bond follows Warding Bond: your bonded summon takes the same damage you take.",
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0",
+          "verified": "6.1.0"
+        }
+      }
+    ]
+  }
+}
