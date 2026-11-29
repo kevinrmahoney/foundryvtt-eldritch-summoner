@@ -51,5 +51,7 @@
         }
       }
     ]
-  }
+  },
+  "manifest": "https://githubusercontent.com",
+  "download": "https://github.com"
 }
